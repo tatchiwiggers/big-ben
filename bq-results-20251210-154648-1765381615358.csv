@@ -1,0 +1,101 @@
+station_name,station_capacity_demanded,time_category,weekday,season,football_match_emirates,football_match_wembley,avg_temp,precipitation,concert_the_02_arena,concert_victoria_park,concert_wembley_stadium,concert_hyde_park,concert_queen_elizabeth_olypic_park
+"St. Mary & St. Michael Church, Stepney",0.08,morning,Monday,summer,0,0,15.3,0,1,0,0,0,0
+"Roscoe Street, St. Luke's",0.1111111111111111,morning,Saturday,autumn,0,0,9.2,34,0,0,0,0,0
+"Sardinia Street, Holborn",0.083333333333333329,night,Monday,winter,0,0,3.2,0,0,0,0,0,0
+"Nesham Street, Wapping",0.125,night,Thursday,winter,0,0,4.9,0,0,0,0,0,0
+"Drummond Street , Euston",0.071428571428571425,night,Sunday,spring,1,0,16.1,0,0,0,0,0,0
+"Carey Street, Holborn",0.125,night,Sunday,summer,0,0,14,0,0,1,0,0,0
+"North Wharf Road, Paddington",0.086956521739130432,morning,Saturday,winter,0,0,8.1,0,0,0,0,0,0
+"Tavistock Place, Bloomsbury",0.10526315789473684,night,Saturday,spring,0,1,8.9,0,1,0,0,0,0
+"Royal Avenue 1, Chelsea",0.2,evening,Sunday,winter,0,0,-1.7,2,1,0,0,0,0
+"Panton Street, West End",0.095238095238095233,night,Tuesday,autumn,0,0,7.7,74,1,0,0,0,0
+"Bow Church Station, Bow",0.05128205128205128,night,Wednesday,winter,0,1,5,24,0,0,0,0,0
+"Hoxton Street, Hoxton",0.07407407407407407,afternoon,Tuesday,summer,0,0,19.7,0,0,0,0,0,0
+"Tallis Street, Temple",0.083333333333333329,evening,Saturday,winter,0,0,12.1,2,0,0,0,0,0
+"Woodstock Street, Mayfair",0.095238095238095233,evening,Saturday,spring,0,0,13.3,0,0,0,0,0,0
+"George Place Mews, Marylebone",0.125,night,Tuesday,summer,0,0,11.4,0,1,0,0,0,0
+"World's End Place, West Chelsea",0.090909090909090912,morning,Friday,autumn,0,0,14.8,0,0,0,0,0,0
+"Jubilee Plaza, Canary Wharf",0.031746031746031744,night,Sunday,summer,0,0,18.4,16,0,0,0,0,0
+"Great Tower Street, Monument",0.083333333333333329,morning,Friday,spring,0,0,11.4,2,0,0,0,0,0
+"Sail Street, Vauxhall",0.083333333333333329,evening,Saturday,spring,0,1,18,108,1,0,0,0,0
+"St. Katharine's Way, Tower",0.083333333333333329,evening,Friday,autumn,0,0,7.6,56,0,0,0,0,0
+"Victoria Park Road, Hackney Central",0.058823529411764705,night,Sunday,winter,0,0,6.2,54,0,0,0,0,0
+"Argyll Road, Kensington",0.10526315789473684,evening,Wednesday,autumn,0,0,18.5,0,0,0,0,0,0
+"Vauxhall Cross, Vauxhall",0.11764705882352941,night,Friday,summer,0,0,25.8,0,0,0,1,0,0
+"Harrowby Street, Marylebone",0.125,morning,Sunday,spring,0,0,15.9,26,0,0,1,0,0
+"Bath Street, St. Luke's",0.1111111111111111,afternoon,Friday,winter,0,0,12,36,0,0,0,0,0
+"Kingsway, Covent Garden",0.125,morning,Thursday,autumn,0,0,20.4,2,1,0,0,0,0
+"Westbridge Road, Battersea",0.071428571428571425,afternoon,Sunday,autumn,0,0,13.3,2,1,0,0,0,0
+"Roscoe Street, St. Luke's",0.1111111111111111,morning,Friday,summer,0,0,20.2,0,0,0,0,0,0
+"Courland Grove, Wandsworth Road",0.05,afternoon,Saturday,winter,1,0,10.4,0,1,0,0,0,0
+"Holland Park, Kensington",0.066666666666666666,evening,Tuesday,summer,0,0,15.3,22,1,0,1,0,0
+"Cleveland Way, Stepney",0.055555555555555552,night,Saturday,autumn,0,0,14.4,72,0,0,0,0,0
+"Mile End Park Leisure Centre, Mile End",0.0425531914893617,afternoon,Friday,winter,0,0,1.9,0,1,0,0,0,0
+"Rainville Road, Hammersmith",0.055555555555555552,evening,Saturday,autumn,0,0,12.5,0,1,0,0,0,0
+"Grenfell Road, Avondale",0.083333333333333329,evening,Thursday,autumn,0,0,14.7,0,0,0,0,0,0
+"Southampton Street, Strand",0.14285714285714285,evening,Saturday,winter,0,0,8.2,110,0,0,0,0,0
+"Gloucester Road (North), Kensington",0.1111111111111111,evening,Thursday,autumn,0,0,12.5,2,0,0,0,0,0
+"Finlay Street, Fulham",0.083333333333333329,afternoon,Thursday,summer,0,0,19.8,4,0,0,0,0,0
+"Royal Avenue 2, Chelsea",0.2,afternoon,Sunday,winter,0,0,12.6,14,0,0,0,0,0
+"St. John's Road, Clapham Junction",0.060606060606060608,afternoon,Sunday,summer,0,0,19.9,0,0,0,0,0,0
+"Neville Gill Close, Wandsworth",0.0625,afternoon,Wednesday,autumn,0,0,14.8,10,0,0,0,0,0
+"Percival Street, Finsbury",0.090909090909090912,afternoon,Saturday,winter,0,0,4,0,0,0,0,0,0
+"Belvedere Road 1, South Bank",0.052631578947368418,afternoon,Sunday,summer,0,0,20.9,4,0,0,0,0,0
+"Sidney Road, Stockwell",0.07407407407407407,morning,Sunday,autumn,0,0,14.4,10,0,0,0,0,0
+"Kensington Church Street, Kensington",0.11764705882352941,morning,Tuesday,summer,0,0,16.2,30,0,0,0,0,0
+"Hoxton Street, Hoxton",0.07407407407407407,morning,Monday,spring,0,0,10.2,0,0,0,0,0,0
+"Drayton Gardens, West Chelsea",0.1111111111111111,morning,Friday,autumn,0,0,17,0,0,0,0,0,0
+"Aberdeen Place, St. John's Wood",0.1111111111111111,afternoon,Saturday,summer,0,0,22.2,0,0,0,0,0,0
+"Barons Court Station, West Kensington",0.0625,morning,Friday,spring,0,0,7.8,48,0,0,0,0,0
+"Hoxton Street, Hoxton",0.07407407407407407,night,Sunday,winter,0,0,9.4,0,1,0,0,0,0
+"Baylis Road, Waterloo",0.090909090909090912,night,Monday,winter,0,0,5.6,6,0,0,0,0,0
+"Mexfield Road, East Putney",0.1111111111111111,afternoon,Friday,spring,0,0,8,0,0,0,0,0,0
+"Clarkson Street, Bethnal Green",0.064516129032258063,afternoon,Friday,winter,0,0,5.3,0,0,0,0,0,0
+"Grafton Street, Mayfair",0.1111111111111111,night,Saturday,spring,0,0,10.8,0,0,0,0,0,0
+"Stewart's Road, Wandsworth Road",0.071428571428571425,afternoon,Tuesday,winter,0,0,2.2,0,1,0,0,0,0
+"Lots Road, West Chelsea",0.083333333333333329,afternoon,Monday,summer,0,0,24.1,0,0,0,0,0,0
+"Malet Street, Bloomsbury",0.040816326530612242,evening,Sunday,winter,0,0,6.8,0,1,0,0,0,0
+"Upcerne Road, West Chelsea",0.068965517241379309,morning,Saturday,winter,0,0,6.7,34,1,0,0,0,0
+"Putney Pier, Wandsworth",0.071428571428571425,morning,Monday,autumn,0,0,12.9,20,0,0,0,0,0
+"Jubilee Street, Stepney",0.071428571428571425,afternoon,Friday,winter,0,0,9.6,48,0,0,0,0,0
+"Greenberry Street, St.John's Wood",0.076923076923076927,afternoon,Saturday,spring,0,1,15.6,6,1,0,1,0,0
+"South Parade, Chelsea",0.1111111111111111,afternoon,Wednesday,spring,0,0,9,0,0,0,0,0,0
+"Austin Road, Battersea Park",0.083333333333333329,night,Wednesday,autumn,0,0,16.2,4,1,0,0,0,0
+"Sloane Avenue, Knightsbridge",0.07407407407407407,night,Sunday,autumn,0,0,15.3,0,1,0,0,0,0
+"St. George Street, Mayfair",0.1111111111111111,afternoon,Sunday,spring,0,0,9.8,0,0,0,0,0,0
+"Selby Street, Whitechapel",0.11764705882352941,afternoon,Saturday,winter,1,0,10.4,38,0,0,0,0,0
+"Coram Street, Bloomsbury",0.068965517241379309,evening,Saturday,summer,0,0,21.2,0,0,0,0,0,0
+"Hoxton Street, Hoxton",0.07407407407407407,afternoon,Sunday,spring,0,0,10.8,50,0,0,1,0,0
+"Usk Road, Clapham Junction",0.066666666666666666,evening,Sunday,summer,0,1,19.2,0,0,0,1,0,0
+"Newton Street, Covent Garden",0.083333333333333329,afternoon,Saturday,summer,0,0,20.6,0,0,0,0,0,0
+"Brunswick Square, Bloomsbury",0.083333333333333329,evening,Sunday,spring,1,0,11.4,0,0,0,0,0,0
+"Harford Street, Mile End",0.086956521739130432,morning,Thursday,winter,0,0,9.4,44,1,0,0,0,0
+"Cleveland Way, Stepney",0.055555555555555552,morning,Sunday,spring,1,0,11.4,0,0,0,0,0,0
+"Ebury Bridge, Pimlico",0.068965517241379309,morning,Monday,spring,0,0,9.7,0,0,0,0,0,0
+"Boston Place, Marylebone",0.076923076923076927,night,Thursday,summer,0,0,19.5,0,0,0,0,0,0
+"Falcon Road, Clapham Junction",0.071428571428571425,night,Wednesday,autumn,0,0,1.1,0,1,0,0,0,0
+"Brick Lane Market, Shoreditch",0.083333333333333329,afternoon,Tuesday,winter,0,0,7.7,40,0,0,0,0,0
+"Sadlers Sports Centre, Finsbury",0.11764705882352941,evening,Friday,autumn,0,0,17,0,0,0,0,0,0
+"Albert Gardens, Stepney",0.060606060606060608,night,Tuesday,summer,0,0,24.2,0,0,0,0,0,0
+"Halford Road, West Kensington",0.083333333333333329,night,Monday,summer,0,0,17.7,142,0,0,0,0,0
+"Buxton Street 1, Shoreditch",0.04878048780487805,morning,Tuesday,winter,0,0,10.8,8,0,0,0,0,0
+"Clifford Street, Mayfair",0.11764705882352941,evening,Wednesday,spring,0,0,10.5,18,0,0,0,0,0
+"Queen's Gate (Central), South Kensington",0.064516129032258063,afternoon,Tuesday,winter,0,0,6.3,4,0,0,0,0,0
+"Castlehaven Road, Camden Town",0.068965517241379309,night,Tuesday,autumn,0,0,19.7,0,0,0,0,0,0
+"Abingdon Villas, Kensington",0.11764705882352941,morning,Tuesday,summer,0,0,24.6,8,0,0,0,0,0
+"Vauxhall Bridge , Pimlico",0.057142857142857141,morning,Thursday,winter,0,0,9.9,38,0,0,0,0,0
+"Sackville Street, Mayfair",0.1111111111111111,evening,Wednesday,summer,0,0,17.6,4,0,0,0,0,0
+"Graham Street, Angel",0.076923076923076927,afternoon,Tuesday,autumn,0,0,14.2,0,0,0,0,0,0
+"Belvedere Road 1, South Bank",0.052631578947368418,morning,Sunday,summer,0,1,23.7,0,0,0,1,0,0
+"Southerton Road, Hammersmith",0.052631578947368418,morning,Saturday,autumn,0,0,14.6,0,0,0,0,0,0
+"Driffield Road, Old Ford",0.10526315789473684,morning,Saturday,summer,0,1,17.4,52,0,0,0,0,0
+"Malmesbury Road, Bow",0.095238095238095233,morning,Sunday,summer,0,0,14.8,0,0,0,0,0,0
+"Christopher Street, Liverpool Street",0.0625,afternoon,Thursday,autumn,0,0,13,0,0,0,0,0,0
+"St. John's Wood Church, The Regent's Park",0.04,afternoon,Wednesday,spring,0,0,13.9,32,0,0,0,0,0
+"Calshot Street , King's Cross",0.083333333333333329,afternoon,Friday,winter,0,0,0,0,0,0,0,0,0
+"Arlington Road, Camden Town",0.083333333333333329,morning,Thursday,winter,0,0,4.9,0,0,0,0,0,0
+"Holy Trinity Brompton, Knightsbridge",0.071428571428571425,evening,Monday,autumn,0,0,11.8,16,0,0,0,0,0
+"Norton Folgate, Liverpool Street",0.086956521739130432,morning,Wednesday,winter,0,0,8.8,2,0,0,0,0,0
+"Greenland Road, Camden Town",0.055555555555555552,night,Friday,summer,0,0,18.9,0,0,0,0,0,0
+"Pembridge Villas, Notting Hill",0.125,evening,Friday,winter,0,0,9,0,1,0,0,0,0
+"Harper Road, The Borough",0.047619047619047616,afternoon,Wednesday,spring,0,0,5.9,8,0,0,0,0,0
